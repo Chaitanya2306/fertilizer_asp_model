@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this dataset or model, please cite it as below."
+title: "Synthetic multi-period fertilizer procurement dataset and ASP feasibility model under supply chain disruptions"
+authors:
+  - family-names: "Bawane"
+    given-names: "Chaitanya"
+    affiliation: "Constructor University"
+version: "1.0"
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/Chaitanya2306/fertilizer_asp_model"
+keywords:
+  - answer set programming
+  - supplier selection
+  - supply chain resilience
+  - fertilizer
+  - synthetic data
+references:
+  - type: article
+    authors:
+      - family-names: "Patil"
+        given-names: "Omkar V."
+      - family-names: "Fatahi Valilai"
+        given-names: "Omid"
+    title: "A logic-driven integrated system for resilient and sustainable supplier selection in supply chains"
+    journal: "Engineering Applications of Artificial Intelligence"
+    volume: 182
+    start: 115955
+    year: 2026
+    doi: "10.1016/j.engappai.2026.115955"
