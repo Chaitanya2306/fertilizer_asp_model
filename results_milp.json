@@ -1,0 +1,4155 @@
+[
+ {
+  "scale": 100,
+  "backups": 33,
+  "policy": {
+   "smax": 30,
+   "vmax": 13902
+  },
+  "cases": [
+   {
+    "scenario": "s0",
+    "name": "S0 Normal",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.019,
+     "variables": 1767,
+     "constraints": 3590,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 6845,
+       "DFR": 100.0,
+       "primaries": 33,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2258964,
+       "budget": 2738570,
+       "budget_use": 82.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 9626,
+       "DFR": 100.0,
+       "primaries": 52,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4182631,
+       "budget": 4983989,
+       "budget_use": 83.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 10970,
+       "DFR": 100.0,
+       "primaries": 63,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 5711503,
+       "budget": 6791949,
+       "budget_use": 84.1,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7498,
+       "DFR": 100.0,
+       "primaries": 37,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2957837,
+       "budget": 3615102,
+       "budget_use": 81.8,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 60,
+     "OAV": 7995
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.05,
+     "variables": 1767,
+     "constraints": 3592,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7106,
+       "DFR": 100.0,
+       "primaries": 55,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2432573,
+       "budget": 2738570,
+       "budget_use": 88.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 9575,
+       "DFR": 100.0,
+       "primaries": 65,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4218004,
+       "budget": 4983989,
+       "budget_use": 84.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 10944,
+       "DFR": 100.0,
+       "primaries": 71,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 5773599,
+       "budget": 6791949,
+       "budget_use": 85.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7861,
+       "DFR": 100.0,
+       "primaries": 57,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3221906,
+       "budget": 3615102,
+       "budget_use": 89.1,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 30,
+     "OAV": 6921
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.005,
+     "variables": 1767,
+     "constraints": 3590,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 6845,
+       "DFR": 100.0,
+       "primaries": 33,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2258964,
+       "budget": 2738570,
+       "budget_use": 82.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 9596,
+       "DFR": 100.0,
+       "primaries": 52,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4175586,
+       "budget": 4983989,
+       "budget_use": 83.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 10914,
+       "DFR": 100.0,
+       "primaries": 64,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 5709206,
+       "budget": 6791949,
+       "budget_use": 84.1,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7579,
+       "DFR": 100.0,
+       "primaries": 37,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3000749,
+       "budget": 3615102,
+       "budget_use": 83.0,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 64,
+     "OAV": 8030,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.005,
+     "variables": 1767,
+     "constraints": 3592,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7106,
+       "DFR": 100.0,
+       "primaries": 55,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2432573,
+       "budget": 2738570,
+       "budget_use": 88.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 9938,
+       "DFR": 100.0,
+       "primaries": 69,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4375972,
+       "budget": 4983989,
+       "budget_use": 87.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 10957,
+       "DFR": 100.0,
+       "primaries": 75,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 5777708,
+       "budget": 6791949,
+       "budget_use": 85.1,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7847,
+       "DFR": 100.0,
+       "primaries": 65,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3198346,
+       "budget": 3615102,
+       "budget_use": 88.5,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 30,
+     "OAV": 7433,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_min_Smax": 0,
+    "min_Smax": 0,
+    "min_Vmax": 6781,
+    "min_budget_factor": 0.8265380859375,
+    "max_demand_factor": 1.8868408203125
+   },
+   {
+    "scenario": "s1",
+    "name": "S1 Partial",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.017,
+     "variables": 1767,
+     "constraints": 3590,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 6963,
+       "DFR": 100.0,
+       "primaries": 33,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2274189,
+       "budget": 2738570,
+       "budget_use": 83.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 12049,
+       "shortage": false,
+       "supplied": 9541,
+       "DFR": 100.0,
+       "primaries": 61,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4201897,
+       "budget": 4983989,
+       "budget_use": 84.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 12049,
+       "shortage": false,
+       "supplied": 10916,
+       "DFR": 100.0,
+       "primaries": 77,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 5769112,
+       "budget": 6791949,
+       "budget_use": 84.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7513,
+       "DFR": 100.0,
+       "primaries": 37,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2965790,
+       "budget": 3615102,
+       "budget_use": 82.0,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 94,
+     "OAV": 12328
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.057,
+     "variables": 1767,
+     "constraints": 3592,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7129,
+       "DFR": 100.0,
+       "primaries": 68,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2464787,
+       "budget": 2738570,
+       "budget_use": 90.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 12049,
+       "shortage": false,
+       "supplied": 9660,
+       "DFR": 100.0,
+       "primaries": 79,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4310660,
+       "budget": 4983989,
+       "budget_use": 86.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 12049,
+       "shortage": false,
+       "supplied": 10997,
+       "DFR": 100.0,
+       "primaries": 83,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 5842137,
+       "budget": 6791949,
+       "budget_use": 86.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7808,
+       "DFR": 100.0,
+       "primaries": 68,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3186255,
+       "budget": 3615102,
+       "budget_use": 88.1,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 30,
+     "OAV": 7060
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.005,
+     "variables": 1767,
+     "constraints": 3590,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 6845,
+       "DFR": 100.0,
+       "primaries": 33,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2258964,
+       "budget": 2738570,
+       "budget_use": 82.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 12049,
+       "shortage": false,
+       "supplied": 9611,
+       "DFR": 100.0,
+       "primaries": 61,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4226117,
+       "budget": 4983989,
+       "budget_use": 84.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 12049,
+       "shortage": false,
+       "supplied": 10954,
+       "DFR": 100.0,
+       "primaries": 77,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 5789180,
+       "budget": 6791949,
+       "budget_use": 85.2,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7579,
+       "DFR": 100.0,
+       "primaries": 37,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3000749,
+       "budget": 3615102,
+       "budget_use": 83.0,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 98,
+     "OAV": 13270,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.006,
+     "variables": 1767,
+     "constraints": 3592,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7106,
+       "DFR": 100.0,
+       "primaries": 55,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2432573,
+       "budget": 2738570,
+       "budget_use": 88.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 12049,
+       "shortage": false,
+       "supplied": 9606,
+       "DFR": 100.0,
+       "primaries": 75,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4277316,
+       "budget": 4983989,
+       "budget_use": 85.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 12049,
+       "shortage": false,
+       "supplied": 10917,
+       "DFR": 100.0,
+       "primaries": 80,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 5777920,
+       "budget": 6791949,
+       "budget_use": 85.1,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7518,
+       "DFR": 100.0,
+       "primaries": 75,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3070140,
+       "budget": 3615102,
+       "budget_use": 84.9,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 30,
+     "OAV": 9174,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_min_Smax": 20,
+    "min_Smax": 0,
+    "min_Vmax": 6781,
+    "min_budget_factor": 0.843017578125,
+    "max_demand_factor": 1.7418212890625
+   },
+   {
+    "scenario": "s2",
+    "name": "S2 Region loss",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.016,
+     "variables": 1767,
+     "constraints": 3524,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 6874,
+       "DFR": 100.0,
+       "primaries": 33,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2241170,
+       "budget": 2738570,
+       "budget_use": 81.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 8641,
+       "shortage": true,
+       "supplied": 9745,
+       "DFR": 100.0,
+       "primaries": 75,
+       "backups": 4,
+       "backup_qty": 1104,
+       "cost": 4814920,
+       "budget": 4983989,
+       "budget_use": 96.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 8641,
+       "shortage": true,
+       "supplied": 10926,
+       "DFR": 100.0,
+       "primaries": 75,
+       "backups": 9,
+       "backup_qty": 2285,
+       "cost": 6742483,
+       "budget": 6791949,
+       "budget_use": 99.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 8641,
+       "shortage": false,
+       "supplied": 7499,
+       "DFR": 100.0,
+       "primaries": 57,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3209137,
+       "budget": 3615102,
+       "budget_use": 88.8,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 104,
+     "OAV": 18559
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.113,
+     "variables": 1767,
+     "constraints": 3526,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 6943,
+       "DFR": 100.0,
+       "primaries": 58,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2491282,
+       "budget": 2738570,
+       "budget_use": 91.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 8641,
+       "shortage": true,
+       "supplied": 9944,
+       "DFR": 100.0,
+       "primaries": 75,
+       "backups": 7,
+       "backup_qty": 1302,
+       "cost": 4938902,
+       "budget": 4983989,
+       "budget_use": 99.1,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 8641,
+       "shortage": true,
+       "supplied": 10908,
+       "DFR": 100.0,
+       "primaries": 75,
+       "backups": 13,
+       "backup_qty": 2266,
+       "cost": 6681730,
+       "budget": 6791949,
+       "budget_use": 98.4,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 8641,
+       "shortage": false,
+       "supplied": 7839,
+       "DFR": 100.0,
+       "primaries": 62,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3355172,
+       "budget": 3615102,
+       "budget_use": 92.8,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 30,
+     "OAV": 7033
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.005,
+     "variables": 1767,
+     "constraints": 3524,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 6845,
+       "DFR": 100.0,
+       "primaries": 33,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2258964,
+       "budget": 2738570,
+       "budget_use": 82.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 8641,
+       "shortage": true,
+       "supplied": 9676,
+       "DFR": 100.0,
+       "primaries": 75,
+       "backups": 4,
+       "backup_qty": 1035,
+       "cost": 4773684,
+       "budget": 4983989,
+       "budget_use": 95.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 8641,
+       "shortage": true,
+       "supplied": 10907,
+       "DFR": 100.0,
+       "primaries": 75,
+       "backups": 9,
+       "backup_qty": 2266,
+       "cost": 6759208,
+       "budget": 6791949,
+       "budget_use": 99.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 8641,
+       "shortage": false,
+       "supplied": 7512,
+       "DFR": 100.0,
+       "primaries": 57,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3222853,
+       "budget": 3615102,
+       "budget_use": 89.1,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 98,
+     "OAV": 17355,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": false,
+     "failed_at": 2,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_min_Smax": 80,
+    "min_Smax": 0,
+    "min_Vmax": 6781,
+    "min_budget_factor": 0.9644775390625,
+    "max_demand_factor": 1.429443359375
+   },
+   {
+    "scenario": "s3",
+    "name": "S3 Multi-outage",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.019,
+     "variables": 1767,
+     "constraints": 3562,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 6859,
+       "DFR": 100.0,
+       "primaries": 33,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2250885,
+       "budget": 2738570,
+       "budget_use": 82.2,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 9545,
+       "DFR": 100.0,
+       "primaries": 53,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4167934,
+       "budget": 4983989,
+       "budget_use": 83.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 9929,
+       "shortage": true,
+       "supplied": 10960,
+       "DFR": 100.0,
+       "primaries": 69,
+       "backups": 4,
+       "backup_qty": 1031,
+       "cost": 6127083,
+       "budget": 6791949,
+       "budget_use": 90.2,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7528,
+       "DFR": 100.0,
+       "primaries": 37,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2980896,
+       "budget": 3615102,
+       "budget_use": 82.5,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 124,
+     "OAV": 17777
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.242,
+     "variables": 1767,
+     "constraints": 3564,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7143,
+       "DFR": 100.0,
+       "primaries": 79,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2429239,
+       "budget": 2738570,
+       "budget_use": 88.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 9586,
+       "DFR": 100.0,
+       "primaries": 83,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4245484,
+       "budget": 4983989,
+       "budget_use": 85.2,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 9929,
+       "shortage": true,
+       "supplied": 10925,
+       "DFR": 100.0,
+       "primaries": 69,
+       "backups": 5,
+       "backup_qty": 996,
+       "cost": 6039968,
+       "budget": 6791949,
+       "budget_use": 88.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7506,
+       "DFR": 100.0,
+       "primaries": 69,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3062480,
+       "budget": 3615102,
+       "budget_use": 84.7,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 30,
+     "OAV": 13044
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.005,
+     "variables": 1767,
+     "constraints": 3562,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 6815,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 6845,
+       "DFR": 100.0,
+       "primaries": 33,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 2258964,
+       "budget": 2738570,
+       "budget_use": 82.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 9541,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 9596,
+       "DFR": 100.0,
+       "primaries": 52,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 4175586,
+       "budget": 4983989,
+       "budget_use": 83.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 10904,
+       "primary_capacity": 9929,
+       "shortage": true,
+       "supplied": 10938,
+       "DFR": 100.0,
+       "primaries": 69,
+       "backups": 4,
+       "backup_qty": 1009,
+       "cost": 6116882,
+       "budget": 6791949,
+       "budget_use": 90.1,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 7497,
+       "primary_capacity": 13630,
+       "shortage": false,
+       "supplied": 7579,
+       "DFR": 100.0,
+       "primaries": 37,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 3000749,
+       "budget": 3615102,
+       "budget_use": 83.0,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 114,
+     "OAV": 16630,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": false,
+     "failed_at": 3,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_min_Smax": 62,
+    "min_Smax": 0,
+    "min_Vmax": 6781,
+    "min_budget_factor": 0.877197265625,
+    "max_demand_factor": 1.5477294921875
+   },
+   {
+    "scenario": "s4",
+    "name": "S4 Compound",
+    "no_stability": {
+     "feasible": false,
+     "status": 2,
+     "seconds": 0.017,
+     "variables": 1767,
+     "constraints": 3501
+    },
+    "with_policy": {
+     "feasible": false,
+     "status": 2,
+     "seconds": 0.141,
+     "variables": 1767,
+     "constraints": 3503
+    },
+    "no_stability_binding": [
+     "budget"
+    ],
+    "with_policy_binding": [
+     "trigger+budget"
+    ],
+    "rolling_no_stability": {
+     "feasible": false,
+     "failed_at": 3,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": false,
+     "failed_at": 2,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_min_Smax": null,
+    "min_Smax": null,
+    "min_Vmax": null,
+    "min_budget_factor": 1.092041015625,
+    "max_demand_factor": 1.1588134765625
+   }
+  ],
+  "verification": [
+   {
+    "scenario": "s0",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s1",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s2",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s3",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s4",
+    "backup_without_shortage_feasible": false
+   }
+  ],
+  "sensitivity_esg": {
+   "s0": {
+    "30": true,
+    "40": true,
+    "45": true,
+    "50": true,
+    "55": true,
+    "60": false
+   },
+   "s2": {
+    "30": true,
+    "40": true,
+    "45": true,
+    "50": false,
+    "55": false,
+    "60": false
+   }
+  },
+  "sensitivity_budget": {
+   "s0": {
+    "0.95": true,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s1": {
+    "0.95": true,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s2": {
+    "0.95": false,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s3": {
+    "0.95": true,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s4": {
+    "0.95": false,
+    "1.0": false,
+    "1.05": false,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   }
+  }
+ },
+ {
+  "scale": 500,
+  "backups": 166,
+  "policy": {
+   "smax": 150,
+   "vmax": 69050
+  },
+  "cases": [
+   {
+    "scenario": "s0",
+    "name": "S0 Normal",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.093,
+     "variables": 8830,
+     "constraints": 17924,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 33853,
+       "DFR": 100.0,
+       "primaries": 160,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 11045500,
+       "budget": 13754842,
+       "budget_use": 80.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 47472,
+       "DFR": 100.0,
+       "primaries": 254,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 20730159,
+       "budget": 25033609,
+       "budget_use": 82.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 54192,
+       "DFR": 100.0,
+       "primaries": 315,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 28568762,
+       "budget": 34111680,
+       "budget_use": 83.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 37279,
+       "DFR": 100.0,
+       "primaries": 182,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 14683852,
+       "budget": 18156267,
+       "budget_use": 80.9,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 304,
+     "OAV": 39254
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.688,
+     "variables": 8830,
+     "constraints": 17926,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 35482,
+       "DFR": 100.0,
+       "primaries": 285,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 12221526,
+       "budget": 13754842,
+       "budget_use": 88.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 47418,
+       "DFR": 100.0,
+       "primaries": 339,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21232344,
+       "budget": 25033609,
+       "budget_use": 84.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 54206,
+       "DFR": 100.0,
+       "primaries": 367,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 28931555,
+       "budget": 34111680,
+       "budget_use": 84.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 38986,
+       "DFR": 100.0,
+       "primaries": 301,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 16213714,
+       "budget": 18156267,
+       "budget_use": 89.3,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 150,
+     "OAV": 34082
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.029,
+     "variables": 8830,
+     "constraints": 17924,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 33853,
+       "DFR": 100.0,
+       "primaries": 160,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 11045500,
+       "budget": 13754842,
+       "budget_use": 80.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 47458,
+       "DFR": 100.0,
+       "primaries": 255,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 20768821,
+       "budget": 25033609,
+       "budget_use": 83.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 54158,
+       "DFR": 100.0,
+       "primaries": 313,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 28562126,
+       "budget": 34111680,
+       "budget_use": 83.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 37252,
+       "DFR": 100.0,
+       "primaries": 182,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 14650944,
+       "budget": 18156267,
+       "budget_use": 80.7,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 314,
+     "OAV": 40907,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.029,
+     "variables": 8830,
+     "constraints": 17926,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 35482,
+       "DFR": 100.0,
+       "primaries": 285,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 12221526,
+       "budget": 13754842,
+       "budget_use": 88.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 49698,
+       "DFR": 100.0,
+       "primaries": 360,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 22136466,
+       "budget": 25033609,
+       "budget_use": 88.4,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 54182,
+       "DFR": 100.0,
+       "primaries": 375,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 28787322,
+       "budget": 34111680,
+       "budget_use": 84.4,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 37304,
+       "DFR": 100.0,
+       "primaries": 319,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 15147816,
+       "budget": 18156267,
+       "budget_use": 83.4,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 148,
+     "OAV": 38940,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_min_Smax": 0,
+    "min_Smax": 0,
+    "min_Vmax": 33680,
+    "min_budget_factor": 0.8173828125,
+    "max_demand_factor": 1.8623046875
+   },
+   {
+    "scenario": "s1",
+    "name": "S1 Partial",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.082,
+     "variables": 8830,
+     "constraints": 17924,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 33882,
+       "DFR": 100.0,
+       "primaries": 161,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 11049447,
+       "budget": 13754842,
+       "budget_use": 80.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 61120,
+       "shortage": false,
+       "supplied": 47399,
+       "DFR": 100.0,
+       "primaries": 282,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 20933555,
+       "budget": 25033609,
+       "budget_use": 83.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 61120,
+       "shortage": false,
+       "supplied": 54157,
+       "DFR": 100.0,
+       "primaries": 360,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 28801017,
+       "budget": 34111680,
+       "budget_use": 84.4,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 37275,
+       "DFR": 100.0,
+       "primaries": 182,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 14672535,
+       "budget": 18156267,
+       "budget_use": 80.8,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 399,
+     "OAV": 51187
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.669,
+     "variables": 8830,
+     "constraints": 17926,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 35520,
+       "DFR": 100.0,
+       "primaries": 320,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 12279665,
+       "budget": 13754842,
+       "budget_use": 89.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 61120,
+       "shortage": false,
+       "supplied": 47406,
+       "DFR": 100.0,
+       "primaries": 373,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21214062,
+       "budget": 25033609,
+       "budget_use": 84.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 61120,
+       "shortage": false,
+       "supplied": 54166,
+       "DFR": 100.0,
+       "primaries": 389,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 28876178,
+       "budget": 34111680,
+       "budget_use": 84.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 39084,
+       "DFR": 100.0,
+       "primaries": 314,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 16154122,
+       "budget": 18156267,
+       "budget_use": 89.0,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 150,
+     "OAV": 34160
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.027,
+     "variables": 8830,
+     "constraints": 17924,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 33853,
+       "DFR": 100.0,
+       "primaries": 160,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 11045500,
+       "budget": 13754842,
+       "budget_use": 80.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 61120,
+       "shortage": false,
+       "supplied": 47395,
+       "DFR": 100.0,
+       "primaries": 281,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 20920174,
+       "budget": 25033609,
+       "budget_use": 83.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 61120,
+       "shortage": false,
+       "supplied": 54163,
+       "DFR": 100.0,
+       "primaries": 363,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 28759322,
+       "budget": 34111680,
+       "budget_use": 84.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 37252,
+       "DFR": 100.0,
+       "primaries": 182,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 14650944,
+       "budget": 18156267,
+       "budget_use": 80.7,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 428,
+     "OAV": 54421,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.029,
+     "variables": 8830,
+     "constraints": 17926,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 35482,
+       "DFR": 100.0,
+       "primaries": 285,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 12221526,
+       "budget": 13754842,
+       "budget_use": 88.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 61120,
+       "shortage": false,
+       "supplied": 47893,
+       "DFR": 100.0,
+       "primaries": 385,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21429220,
+       "budget": 25033609,
+       "budget_use": 85.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 61120,
+       "shortage": false,
+       "supplied": 54174,
+       "DFR": 100.0,
+       "primaries": 407,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 28771989,
+       "budget": 34111680,
+       "budget_use": 84.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 37256,
+       "DFR": 100.0,
+       "primaries": 380,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 15522940,
+       "budget": 18156267,
+       "budget_use": 85.5,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 149,
+     "OAV": 47720,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_min_Smax": 58,
+    "min_Smax": 0,
+    "min_Vmax": 33680,
+    "min_budget_factor": 0.8289794921875,
+    "max_demand_factor": 1.74072265625
+   },
+   {
+    "scenario": "s2",
+    "name": "S2 Region loss",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.09,
+     "variables": 8830,
+     "constraints": 17603,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 33907,
+       "DFR": 100.0,
+       "primaries": 164,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 11131653,
+       "budget": 13754842,
+       "budget_use": 80.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 43659,
+       "shortage": true,
+       "supplied": 47537,
+       "DFR": 100.0,
+       "primaries": 375,
+       "backups": 14,
+       "backup_qty": 3878,
+       "cost": 23446872,
+       "budget": 25033609,
+       "budget_use": 93.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 43659,
+       "shortage": true,
+       "supplied": 54219,
+       "DFR": 100.0,
+       "primaries": 375,
+       "backups": 40,
+       "backup_qty": 10560,
+       "cost": 33682205,
+       "budget": 34111680,
+       "budget_use": 98.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 43659,
+       "shortage": false,
+       "supplied": 37237,
+       "DFR": 100.0,
+       "primaries": 282,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 16150780,
+       "budget": 18156267,
+       "budget_use": 89.0,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 492,
+     "OAV": 83002
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.229,
+     "variables": 8830,
+     "constraints": 17605,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 35530,
+       "DFR": 100.0,
+       "primaries": 296,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 12771724,
+       "budget": 13754842,
+       "budget_use": 92.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 43659,
+       "shortage": true,
+       "supplied": 49747,
+       "DFR": 100.0,
+       "primaries": 375,
+       "backups": 24,
+       "backup_qty": 6088,
+       "cost": 25011974,
+       "budget": 25033609,
+       "budget_use": 99.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 43659,
+       "shortage": true,
+       "supplied": 54200,
+       "DFR": 100.0,
+       "primaries": 375,
+       "backups": 42,
+       "backup_qty": 10541,
+       "cost": 33537927,
+       "budget": 34111680,
+       "budget_use": 98.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 43659,
+       "shortage": false,
+       "supplied": 37282,
+       "DFR": 100.0,
+       "primaries": 323,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 16154942,
+       "budget": 18156267,
+       "budget_use": 89.0,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 149,
+     "OAV": 37716
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.027,
+     "variables": 8830,
+     "constraints": 17603,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 33853,
+       "DFR": 100.0,
+       "primaries": 160,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 11045500,
+       "budget": 13754842,
+       "budget_use": 80.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 43659,
+       "shortage": true,
+       "supplied": 47450,
+       "DFR": 100.0,
+       "primaries": 375,
+       "backups": 14,
+       "backup_qty": 3791,
+       "cost": 23437098,
+       "budget": 25033609,
+       "budget_use": 93.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 43659,
+       "shortage": true,
+       "supplied": 54317,
+       "DFR": 100.0,
+       "primaries": 375,
+       "backups": 40,
+       "backup_qty": 10658,
+       "cost": 33970170,
+       "budget": 34111680,
+       "budget_use": 99.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 43659,
+       "shortage": false,
+       "supplied": 37248,
+       "DFR": 100.0,
+       "primaries": 280,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 16184361,
+       "budget": 18156267,
+       "budget_use": 89.1,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 504,
+     "OAV": 84903,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": false,
+     "failed_at": 2,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_min_Smax": 409,
+    "min_Smax": 0,
+    "min_Vmax": 33680,
+    "min_budget_factor": 0.952880859375,
+    "max_demand_factor": 1.41845703125
+   },
+   {
+    "scenario": "s3",
+    "name": "S3 Multi-outage",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.102,
+     "variables": 8830,
+     "constraints": 17777,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 33925,
+       "DFR": 100.0,
+       "primaries": 161,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 11065984,
+       "budget": 13754842,
+       "budget_use": 80.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 47450,
+       "DFR": 100.0,
+       "primaries": 257,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 20731869,
+       "budget": 25033609,
+       "budget_use": 82.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 47572,
+       "shortage": true,
+       "supplied": 54235,
+       "DFR": 100.0,
+       "primaries": 335,
+       "backups": 24,
+       "backup_qty": 6663,
+       "cost": 31135849,
+       "budget": 34111680,
+       "budget_use": 91.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 37309,
+       "DFR": 100.0,
+       "primaries": 182,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 14695351,
+       "budget": 18156267,
+       "budget_use": 80.9,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 583,
+     "OAV": 86048
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.387,
+     "variables": 8830,
+     "constraints": 17779,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 35516,
+       "DFR": 100.0,
+       "primaries": 256,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 12195044,
+       "budget": 13754842,
+       "budget_use": 88.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 47390,
+       "DFR": 100.0,
+       "primaries": 339,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21260306,
+       "budget": 25033609,
+       "budget_use": 84.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 47572,
+       "shortage": true,
+       "supplied": 54222,
+       "DFR": 100.0,
+       "primaries": 335,
+       "backups": 34,
+       "backup_qty": 6650,
+       "cost": 31008088,
+       "budget": 34111680,
+       "budget_use": 90.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 39068,
+       "DFR": 100.0,
+       "primaries": 280,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 16182570,
+       "budget": 18156267,
+       "budget_use": 89.1,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 150,
+     "OAV": 36444
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.028,
+     "variables": 8830,
+     "constraints": 17777,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 33848,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 33853,
+       "DFR": 100.0,
+       "primaries": 160,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 11045500,
+       "budget": 13754842,
+       "budget_use": 80.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 47387,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 47458,
+       "DFR": 100.0,
+       "primaries": 255,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 20768821,
+       "budget": 25033609,
+       "budget_use": 83.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 54157,
+       "primary_capacity": 47572,
+       "shortage": true,
+       "supplied": 54362,
+       "DFR": 100.0,
+       "primaries": 335,
+       "backups": 25,
+       "backup_qty": 6790,
+       "cost": 31333627,
+       "budget": 34111680,
+       "budget_use": 91.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 37233,
+       "primary_capacity": 67696,
+       "shortage": false,
+       "supplied": 37252,
+       "DFR": 100.0,
+       "primaries": 182,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 14650944,
+       "budget": 18156267,
+       "budget_use": 80.7,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 604,
+     "OAV": 89325,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": false,
+     "failed_at": 3,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_min_Smax": 341,
+    "min_Smax": 0,
+    "min_Vmax": 33680,
+    "min_budget_factor": 0.8887939453125,
+    "max_demand_factor": 1.4906005859375
+   },
+   {
+    "scenario": "s4",
+    "name": "S4 Compound",
+    "no_stability": {
+     "feasible": false,
+     "status": 2,
+     "seconds": 0.091,
+     "variables": 8830,
+     "constraints": 17484
+    },
+    "with_policy": {
+     "feasible": false,
+     "status": 2,
+     "seconds": 0.192,
+     "variables": 8830,
+     "constraints": 17486
+    },
+    "no_stability_binding": [
+     "budget"
+    ],
+    "with_policy_binding": [
+     "trigger+budget"
+    ],
+    "rolling_no_stability": {
+     "feasible": false,
+     "failed_at": 3,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": false,
+     "failed_at": 2,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_min_Smax": null,
+    "min_Smax": null,
+    "min_Vmax": null,
+    "min_budget_factor": 1.109130859375,
+    "max_demand_factor": 1.102783203125
+   }
+  ],
+  "verification": [
+   {
+    "scenario": "s0",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s1",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s2",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s3",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s4",
+    "backup_without_shortage_feasible": false
+   }
+  ],
+  "sensitivity_esg": {
+   "s0": {
+    "30": true,
+    "40": true,
+    "45": true,
+    "50": true,
+    "55": true,
+    "60": false
+   },
+   "s2": {
+    "30": true,
+    "40": true,
+    "45": true,
+    "50": false,
+    "55": false,
+    "60": false
+   }
+  },
+  "sensitivity_budget": {
+   "s0": {
+    "0.95": true,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s1": {
+    "0.95": true,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s2": {
+    "0.95": false,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s3": {
+    "0.95": true,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s4": {
+    "0.95": false,
+    "1.0": false,
+    "1.05": false,
+    "1.1": false,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   }
+  }
+ },
+ {
+  "scale": 1000,
+  "backups": 333,
+  "policy": {
+   "smax": 300,
+   "vmax": 135795
+  },
+  "cases": [
+   {
+    "scenario": "s0",
+    "name": "S0 Normal",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.188,
+     "variables": 17667,
+     "constraints": 35790,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 66567,
+       "DFR": 100.0,
+       "primaries": 319,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21831521,
+       "budget": 27134232,
+       "budget_use": 80.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 93230,
+       "DFR": 100.0,
+       "primaries": 504,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 40963841,
+       "budget": 49383763,
+       "budget_use": 83.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 106518,
+       "DFR": 100.0,
+       "primaries": 616,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 56371092,
+       "budget": 67293883,
+       "budget_use": 83.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 73227,
+       "DFR": 100.0,
+       "primaries": 362,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 28985505,
+       "budget": 35816708,
+       "budget_use": 80.9,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 567,
+     "OAV": 75214
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 1.865,
+     "variables": 17667,
+     "constraints": 35792,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 69885,
+       "DFR": 100.0,
+       "primaries": 564,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 24055476,
+       "budget": 27134232,
+       "budget_use": 88.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 93244,
+       "DFR": 100.0,
+       "primaries": 666,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 41790862,
+       "budget": 49383763,
+       "budget_use": 84.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 106534,
+       "DFR": 100.0,
+       "primaries": 715,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 56859184,
+       "budget": 67293883,
+       "budget_use": 84.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 76877,
+       "DFR": 100.0,
+       "primaries": 570,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 31816870,
+       "budget": 35816708,
+       "budget_use": 88.8,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 300,
+     "OAV": 66651
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.056,
+     "variables": 17667,
+     "constraints": 35790,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 66567,
+       "DFR": 100.0,
+       "primaries": 319,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21831521,
+       "budget": 27134232,
+       "budget_use": 80.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 93270,
+       "DFR": 100.0,
+       "primaries": 505,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 40998046,
+       "budget": 49383763,
+       "budget_use": 83.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 106545,
+       "DFR": 100.0,
+       "primaries": 618,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 56424556,
+       "budget": 67293883,
+       "budget_use": 83.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 73266,
+       "DFR": 100.0,
+       "primaries": 363,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 29040650,
+       "budget": 35816708,
+       "budget_use": 81.1,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 582,
+     "OAV": 76587,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.056,
+     "variables": 17667,
+     "constraints": 35792,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 69885,
+       "DFR": 100.0,
+       "primaries": 564,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 24055476,
+       "budget": 27134232,
+       "budget_use": 88.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 97847,
+       "DFR": 100.0,
+       "primaries": 725,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 43863451,
+       "budget": 49383763,
+       "budget_use": 88.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 106534,
+       "DFR": 100.0,
+       "primaries": 757,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 56854444,
+       "budget": 67293883,
+       "budget_use": 84.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 73242,
+       "DFR": 100.0,
+       "primaries": 686,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 30090780,
+       "budget": 35816708,
+       "budget_use": 84.0,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 294,
+     "OAV": 80258,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_min_Smax": 0,
+    "min_Smax": 0,
+    "min_Vmax": 66234,
+    "min_budget_factor": 0.8173828125,
+    "max_demand_factor": 1.887939453125
+   },
+   {
+    "scenario": "s1",
+    "name": "S1 Partial",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.179,
+     "variables": 17667,
+     "constraints": 35790,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 66568,
+       "DFR": 100.0,
+       "primaries": 320,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21793140,
+       "budget": 27134232,
+       "budget_use": 80.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 119457,
+       "shortage": false,
+       "supplied": 93209,
+       "DFR": 100.0,
+       "primaries": 572,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 41243975,
+       "budget": 49383763,
+       "budget_use": 83.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 119457,
+       "shortage": false,
+       "supplied": 106507,
+       "DFR": 100.0,
+       "primaries": 727,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 56729471,
+       "budget": 67293883,
+       "budget_use": 84.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 73249,
+       "DFR": 100.0,
+       "primaries": 364,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 29047043,
+       "budget": 35816708,
+       "budget_use": 81.1,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 886,
+     "OAV": 112301
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 3.619,
+     "variables": 17667,
+     "constraints": 35792,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 69860,
+       "DFR": 100.0,
+       "primaries": 551,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 24026182,
+       "budget": 27134232,
+       "budget_use": 88.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 119457,
+       "shortage": false,
+       "supplied": 93266,
+       "DFR": 100.0,
+       "primaries": 720,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 41783740,
+       "budget": 49383763,
+       "budget_use": 84.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 119457,
+       "shortage": false,
+       "supplied": 106515,
+       "DFR": 100.0,
+       "primaries": 771,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 57013161,
+       "budget": 67293883,
+       "budget_use": 84.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 76879,
+       "DFR": 100.0,
+       "primaries": 699,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 31807707,
+       "budget": 35816708,
+       "budget_use": 88.8,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 300,
+     "OAV": 66868
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.052,
+     "variables": 17667,
+     "constraints": 35790,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 66567,
+       "DFR": 100.0,
+       "primaries": 319,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21831521,
+       "budget": 27134232,
+       "budget_use": 80.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 119457,
+       "shortage": false,
+       "supplied": 93256,
+       "DFR": 100.0,
+       "primaries": 568,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 41373386,
+       "budget": 49383763,
+       "budget_use": 83.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 119457,
+       "shortage": false,
+       "supplied": 106506,
+       "DFR": 100.0,
+       "primaries": 727,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 56720165,
+       "budget": 67293883,
+       "budget_use": 84.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 73266,
+       "DFR": 100.0,
+       "primaries": 363,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 29040650,
+       "budget": 35816708,
+       "budget_use": 81.1,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 876,
+     "OAV": 111381,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.07,
+     "variables": 17667,
+     "constraints": 35792,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 69885,
+       "DFR": 100.0,
+       "primaries": 564,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 24055476,
+       "budget": 27134232,
+       "budget_use": 88.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 119457,
+       "shortage": false,
+       "supplied": 93216,
+       "DFR": 100.0,
+       "primaries": 758,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 41845020,
+       "budget": 49383763,
+       "budget_use": 84.7,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 119457,
+       "shortage": false,
+       "supplied": 106550,
+       "DFR": 100.0,
+       "primaries": 815,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 56889538,
+       "budget": 67293883,
+       "budget_use": 84.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 73302,
+       "DFR": 100.0,
+       "primaries": 767,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 30663518,
+       "budget": 35816708,
+       "budget_use": 85.6,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 299,
+     "OAV": 89440,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_min_Smax": 188,
+    "min_Smax": 0,
+    "min_Vmax": 66234,
+    "min_budget_factor": 0.8302001953125,
+    "max_demand_factor": 1.759765625
+   },
+   {
+    "scenario": "s2",
+    "name": "S2 Region loss",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.254,
+     "variables": 17667,
+     "constraints": 35199,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 66696,
+       "DFR": 100.0,
+       "primaries": 321,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21812137,
+       "budget": 27134232,
+       "budget_use": 80.4,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 88479,
+       "shortage": true,
+       "supplied": 93216,
+       "DFR": 100.0,
+       "primaries": 750,
+       "backups": 17,
+       "backup_qty": 4737,
+       "cost": 45103431,
+       "budget": 49383763,
+       "budget_use": 91.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 88479,
+       "shortage": true,
+       "supplied": 106612,
+       "DFR": 100.0,
+       "primaries": 750,
+       "backups": 69,
+       "backup_qty": 18133,
+       "cost": 65392836,
+       "budget": 67293883,
+       "budget_use": 97.2,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 88479,
+       "shortage": false,
+       "supplied": 73231,
+       "DFR": 100.0,
+       "primaries": 539,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 31819304,
+       "budget": 35816708,
+       "budget_use": 88.8,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 1006,
+     "OAV": 162617
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.686,
+     "variables": 17667,
+     "constraints": 35201,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 66618,
+       "DFR": 100.0,
+       "primaries": 587,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 24160970,
+       "budget": 27134232,
+       "budget_use": 89.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 88479,
+       "shortage": true,
+       "supplied": 97413,
+       "DFR": 100.0,
+       "primaries": 750,
+       "backups": 33,
+       "backup_qty": 8934,
+       "cost": 48030669,
+       "budget": 49383763,
+       "budget_use": 97.3,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 88479,
+       "shortage": true,
+       "supplied": 106516,
+       "DFR": 100.0,
+       "primaries": 750,
+       "backups": 69,
+       "backup_qty": 18036,
+       "cost": 64868078,
+       "budget": 67293883,
+       "budget_use": 96.4,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 88479,
+       "shortage": false,
+       "supplied": 73244,
+       "DFR": 100.0,
+       "primaries": 615,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 31882694,
+       "budget": 35816708,
+       "budget_use": 89.0,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 300,
+     "OAV": 73593
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.048,
+     "variables": 17667,
+     "constraints": 35199,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 66567,
+       "DFR": 100.0,
+       "primaries": 319,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21831521,
+       "budget": 27134232,
+       "budget_use": 80.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 88479,
+       "shortage": true,
+       "supplied": 93227,
+       "DFR": 100.0,
+       "primaries": 750,
+       "backups": 17,
+       "backup_qty": 4748,
+       "cost": 45359896,
+       "budget": 49383763,
+       "budget_use": 91.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 88479,
+       "shortage": true,
+       "supplied": 106546,
+       "DFR": 100.0,
+       "primaries": 750,
+       "backups": 68,
+       "backup_qty": 18067,
+       "cost": 65109489,
+       "budget": 67293883,
+       "budget_use": 96.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 88479,
+       "shortage": false,
+       "supplied": 73238,
+       "DFR": 100.0,
+       "primaries": 530,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 31826666,
+       "budget": 35816708,
+       "budget_use": 88.9,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 1009,
+     "OAV": 159925,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": false,
+     "failed_at": 2,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_min_Smax": 789,
+    "min_Smax": 0,
+    "min_Vmax": 66234,
+    "min_budget_factor": 0.943115234375,
+    "max_demand_factor": 1.4686279296875
+   },
+   {
+    "scenario": "s3",
+    "name": "S3 Multi-outage",
+    "no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.2,
+     "variables": 17667,
+     "constraints": 35499,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 66666,
+       "DFR": 100.0,
+       "primaries": 322,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21913516,
+       "budget": 27134232,
+       "budget_use": 80.8,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 93204,
+       "DFR": 100.0,
+       "primaries": 514,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 40942793,
+       "budget": 49383763,
+       "budget_use": 82.9,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 92996,
+       "shortage": true,
+       "supplied": 106685,
+       "DFR": 100.0,
+       "primaries": 656,
+       "backups": 50,
+       "backup_qty": 13689,
+       "cost": 61665142,
+       "budget": 67293883,
+       "budget_use": 91.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 73283,
+       "DFR": 100.0,
+       "primaries": 365,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 29135013,
+       "budget": 35816708,
+       "budget_use": 81.3,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 1175,
+     "OAV": 177041
+    },
+    "with_policy": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 1.189,
+     "variables": 17667,
+     "constraints": 35501,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 69874,
+       "DFR": 100.0,
+       "primaries": 500,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 24312870,
+       "budget": 27134232,
+       "budget_use": 89.6,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 93203,
+       "DFR": 100.0,
+       "primaries": 648,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 42039452,
+       "budget": 49383763,
+       "budget_use": 85.1,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 92996,
+       "shortage": true,
+       "supplied": 106554,
+       "DFR": 100.0,
+       "primaries": 656,
+       "backups": 70,
+       "backup_qty": 13558,
+       "cost": 61594028,
+       "budget": 67293883,
+       "budget_use": 91.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 76868,
+       "DFR": 100.0,
+       "primaries": 550,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 32140456,
+       "budget": 35816708,
+       "budget_use": 89.7,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 300,
+     "OAV": 72952
+    },
+    "rolling_no_stability": {
+     "feasible": true,
+     "status": 0,
+     "seconds": 0.052,
+     "variables": 17667,
+     "constraints": 35499,
+     "per_period": [
+      {
+       "t": 1,
+       "demand": 66566,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 66567,
+       "DFR": 100.0,
+       "primaries": 319,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 21831521,
+       "budget": 27134232,
+       "budget_use": 80.5,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 2,
+       "demand": 93193,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 93270,
+       "DFR": 100.0,
+       "primaries": 505,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 40998046,
+       "budget": 49383763,
+       "budget_use": 83.0,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 3,
+       "demand": 106506,
+       "primary_capacity": 92996,
+       "shortage": true,
+       "supplied": 106539,
+       "DFR": 100.0,
+       "primaries": 656,
+       "backups": 49,
+       "backup_qty": 13543,
+       "cost": 61310660,
+       "budget": 67293883,
+       "budget_use": 91.1,
+       "BC": 1,
+       "cap_ok": true
+      },
+      {
+       "t": 4,
+       "demand": 73223,
+       "primary_capacity": 133133,
+       "shortage": false,
+       "supplied": 73266,
+       "DFR": 100.0,
+       "primaries": 363,
+       "backups": 0,
+       "backup_qty": 0,
+       "cost": 29040650,
+       "budget": 35816708,
+       "budget_use": 81.1,
+       "BC": 1,
+       "cap_ok": true
+      }
+     ],
+     "SS": 1114,
+     "OAV": 168643,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": true
+      },
+      {
+       "period": 4,
+       "feasible": true
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": false,
+     "failed_at": 3,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_min_Smax": 621,
+    "min_Smax": 1,
+    "min_Vmax": 66628,
+    "min_budget_factor": 0.894287109375,
+    "max_demand_factor": 1.5111083984375
+   },
+   {
+    "scenario": "s4",
+    "name": "S4 Compound",
+    "no_stability": {
+     "feasible": false,
+     "status": 2,
+     "seconds": 0.203,
+     "variables": 17667,
+     "constraints": 34970
+    },
+    "with_policy": {
+     "feasible": false,
+     "status": 2,
+     "seconds": 0.568,
+     "variables": 17667,
+     "constraints": 34972
+    },
+    "no_stability_binding": [
+     "budget"
+    ],
+    "with_policy_binding": [
+     "trigger+budget",
+     "budget+variation"
+    ],
+    "rolling_no_stability": {
+     "feasible": false,
+     "failed_at": 3,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": true
+      },
+      {
+       "period": 3,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_with_policy": {
+     "feasible": false,
+     "failed_at": 2,
+     "steps": [
+      {
+       "period": 1,
+       "feasible": true
+      },
+      {
+       "period": 2,
+       "feasible": false
+      }
+     ]
+    },
+    "rolling_min_Smax": null,
+    "min_Smax": null,
+    "min_Vmax": null,
+    "min_budget_factor": 1.0816650390625,
+    "max_demand_factor": 1.164306640625
+   }
+  ],
+  "verification": [
+   {
+    "scenario": "s0",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s1",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s2",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s3",
+    "backup_without_shortage_feasible": false
+   },
+   {
+    "scenario": "s4",
+    "backup_without_shortage_feasible": false
+   }
+  ],
+  "sensitivity_esg": {
+   "s0": {
+    "30": true,
+    "40": true,
+    "45": true,
+    "50": true,
+    "55": true,
+    "60": false
+   },
+   "s2": {
+    "30": true,
+    "40": true,
+    "45": true,
+    "50": false,
+    "55": false,
+    "60": false
+   }
+  },
+  "sensitivity_budget": {
+   "s0": {
+    "0.95": true,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s1": {
+    "0.95": true,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s2": {
+    "0.95": true,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s3": {
+    "0.95": true,
+    "1.0": true,
+    "1.05": true,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   },
+   "s4": {
+    "0.95": false,
+    "1.0": false,
+    "1.05": false,
+    "1.1": true,
+    "1.15": true,
+    "1.2": true,
+    "1.3": true
+   }
+  }
+ }
+]
