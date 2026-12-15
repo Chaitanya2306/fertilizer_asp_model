@@ -1,7 +1,12 @@
-# Feasibility-based multi-period fertilizer procurement (ASP)
+# fertilizer_asp_model
 
-Research project model, built on the declarative supplier-selection approach of Patil & Fatahi Valilai (2026).
-Same structure as their repository: synthetic dataset at three scales, an ASP model, and a script that runs every experiment.
+Synthetic multi-period fertilizer procurement dataset and a feasibility-based Answer Set Programming (ASP) model
+for supplier selection under supply chain disruptions, with budget, supplier-stability and ESG rules.
+
+This repository contains the data, model and code for the research project
+*"Optimising Fertilizer Procurement Costs and Supplier Stability Under Supply Chain Disruptions"*
+(Constructor University, 2026). It extends the declarative supplier-selection approach and repository of
+Patil & Fatahi Valilai (2026): a synthetic dataset at three scales, an ASP model, and scripts that run every experiment.
 
 | File | What it is |
 |---|---|
@@ -14,6 +19,8 @@ Same structure as their repository: synthetic dataset at three scales, an ASP mo
 | `common.py` | Shared settings and data reader |
 | `make_report.py` | Turns result files into `results_summary.md` / `.csv` |
 | `results_milp.json`, `results_summary.md`, `results_summary.csv` | Results of the verification model |
+| `compare_omkar.py`, `comparison.json` | Runs the model of Patil & Fatahi Valilai (2026) on this dataset; comparison results |
+| `fig_switches.png`, `fig_budget.png` | Figures 2 and 3 of the paper (1,000-supplier scale) |
 
 ## Run
 
@@ -22,6 +29,11 @@ Same structure as their repository: synthetic dataset at three scales, an ASP mo
     python3 run_experiments.py                   # ASP, all three scales
     python3 milp_check.py                        # verification model (no clingo needed)
     python3 generate_data.py                     # rebuild the dataset (same seed -> same data)
+
+To run the comparison, first download the repository of Patil & Fatahi Valilai
+(https://github.com/omkarvpatil18/My_publication_codes) and point to its `EAAI-main` folder:
+
+    OMKAR_DIR=~/Downloads/EAAI-main python3 compare_omkar.py
 
 `run_experiments.py` prints MATCH / CHECK against `results_milp.json` and writes `results_asp.json` / `results_asp.csv`.
 
@@ -65,3 +77,16 @@ A. F_s per scenario with the whole horizon known. B. Binding requirement when in
 then in pairs). C. Rolling re-planning: each quarter decided when its disruption becomes known. D. Thresholds by repeated
 feasibility checks (smallest S_max, V_max, budget factor; largest demand factor). E. Verification (a backup forced into a
 quarter without shortage must be infeasible). F. Sensitivity to the ESG minimum and the budget.
+
+## Citation
+
+If you use this dataset or model, please cite this repository (see `CITATION.cff`) and the work it builds on:
+
+Patil, O. V., & Fatahi Valilai, O. (2026). A logic-driven integrated system for resilient and sustainable supplier
+selection in supply chains. *Engineering Applications of Artificial Intelligence*, 182, 115955.
+https://doi.org/10.1016/j.engappai.2026.115955 . Dataset: https://doi.org/10.6084/m9.figshare.31305760
+
+## Licence
+
+Code: MIT licence (see `LICENSE`). Data (`dataset_*.xlsx`, `instance_*.lp`, result files): CC BY 4.0.
+All data is synthetic; it contains no real supplier or company information.
