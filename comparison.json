@@ -1,0 +1,1805 @@
+[
+ {
+  "scale": 100,
+  "SC": 2439,
+  "EN": 2139,
+  "policy": {
+   "smax": 30,
+   "vmax": 13902
+  },
+  "cases": [
+   {
+    "scenario": "s0",
+    "name": "S0 Normal",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 108.0,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 4848321,
+       "budget_use": 177.0,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 48.6,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 6302524,
+       "budget_use": 126.5,
+       "BC": 0
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 30.0,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 7515186,
+       "budget_use": 110.6,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 89.1,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 5817876,
+       "budget_use": 160.9,
+       "BC": 0
+      }
+     ],
+     "SS": 0,
+     "OAV": 0,
+     "total_cost": 24483907,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 6815,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 38,
+       "ineligible_used": 1,
+       "cost": 2158108,
+       "budget_use": 78.8,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 9541,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 57,
+       "ineligible_used": 3,
+       "cost": 4028388,
+       "budget_use": 80.8,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 10904,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 69,
+       "ineligible_used": 3,
+       "cost": 5576755,
+       "budget_use": 82.1,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 7497,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 43,
+       "ineligible_used": 3,
+       "cost": 2865297,
+       "budget_use": 79.3,
+       "BC": 1
+      }
+     ],
+     "SS": 57,
+     "OAV": 7496,
+     "total_cost": 14628548,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s1",
+    "name": "S1 Partial",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 108.0,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 4848321,
+       "budget_use": 177.0,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 12594,
+       "oversupply_pct": 32.0,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 5620166,
+       "budget_use": 112.8,
+       "BC": 0
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 12594,
+       "oversupply_pct": 15.5,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 6701517,
+       "budget_use": 98.7,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 89.1,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 5817876,
+       "budget_use": 160.9,
+       "BC": 0
+      }
+     ],
+     "SS": 0,
+     "OAV": 3162,
+     "total_cost": 22987880,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 6815,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 38,
+       "ineligible_used": 1,
+       "cost": 2158108,
+       "budget_use": 78.8,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 9541,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 68,
+       "ineligible_used": 3,
+       "cost": 4102720,
+       "budget_use": 82.3,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 10904,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 82,
+       "ineligible_used": 3,
+       "cost": 5679904,
+       "budget_use": 83.6,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 7497,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 43,
+       "ineligible_used": 3,
+       "cost": 2865297,
+       "budget_use": 79.3,
+       "BC": 1
+      }
+     ],
+     "SS": 83,
+     "OAV": 11470,
+     "total_cost": 14806029,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s2",
+    "name": "S2 Region loss",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 108.0,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 4848321,
+       "budget_use": 177.0,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 9592,
+       "oversupply_pct": 0.5,
+       "backups": 4,
+       "primaries": 75,
+       "ineligible_used": 0,
+       "cost": 4725628,
+       "budget_use": 94.8,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 11076,
+       "oversupply_pct": 1.6,
+       "backups": 11,
+       "primaries": 75,
+       "ineligible_used": 0,
+       "cost": 6868835,
+       "budget_use": 101.1,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 8641,
+       "oversupply_pct": 15.3,
+       "backups": 0,
+       "primaries": 75,
+       "ineligible_used": 0,
+       "cost": 3716113,
+       "budget_use": 102.8,
+       "BC": 0
+      }
+     ],
+     "SS": 25,
+     "OAV": 10404,
+     "total_cost": 20158897,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 6815,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 38,
+       "ineligible_used": 1,
+       "cost": 2158108,
+       "budget_use": 78.8,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 9541,
+       "oversupply_pct": 0.0,
+       "backups": 6,
+       "primaries": 75,
+       "ineligible_used": 0,
+       "cost": 4585163,
+       "budget_use": 92.0,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 10904,
+       "oversupply_pct": 0.0,
+       "backups": 11,
+       "primaries": 75,
+       "ineligible_used": 0,
+       "cost": 6544953,
+       "budget_use": 96.4,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 7497,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 62,
+       "ineligible_used": 0,
+       "cost": 3172196,
+       "budget_use": 87.7,
+       "BC": 1
+      }
+     ],
+     "SS": 94,
+     "OAV": 17218,
+     "total_cost": 16460420,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s3",
+    "name": "S3 Multi-outage",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 108.0,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 4848321,
+       "budget_use": 177.0,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 48.6,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 6302524,
+       "budget_use": 126.5,
+       "BC": 0
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 11058,
+       "oversupply_pct": 1.4,
+       "backups": 4,
+       "primaries": 70,
+       "ineligible_used": 1,
+       "cost": 6155527,
+       "budget_use": 90.6,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 89.1,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 5817876,
+       "budget_use": 160.9,
+       "BC": 0
+      }
+     ],
+     "SS": 60,
+     "OAV": 10038,
+     "total_cost": 23124248,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 6815,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 38,
+       "ineligible_used": 1,
+       "cost": 2158108,
+       "budget_use": 78.8,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 9541,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 57,
+       "ineligible_used": 3,
+       "cost": 4028388,
+       "budget_use": 80.8,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 10904,
+       "oversupply_pct": 0.0,
+       "backups": 5,
+       "primaries": 70,
+       "ineligible_used": 1,
+       "cost": 5908985,
+       "budget_use": 87.0,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 7497,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 43,
+       "ineligible_used": 3,
+       "cost": 2865297,
+       "budget_use": 79.3,
+       "BC": 1
+      }
+     ],
+     "SS": 107,
+     "OAV": 16538,
+     "total_cost": 14960778,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s4",
+    "name": "S4 Compound",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 14175,
+       "oversupply_pct": 108.0,
+       "backups": 0,
+       "primaries": 100,
+       "ineligible_used": 3,
+       "cost": 4848321,
+       "budget_use": 177.0,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 9543,
+       "oversupply_pct": 0.0,
+       "backups": 7,
+       "primaries": 75,
+       "ineligible_used": 0,
+       "cost": 4866289,
+       "budget_use": 97.6,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 10916,
+       "oversupply_pct": 0.1,
+       "backups": 25,
+       "primaries": 52,
+       "ineligible_used": 0,
+       "cost": 7579990,
+       "budget_use": 111.6,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 8641,
+       "oversupply_pct": 15.3,
+       "backups": 0,
+       "primaries": 75,
+       "ineligible_used": 0,
+       "cost": 3716113,
+       "budget_use": 102.8,
+       "BC": 0
+      }
+     ],
+     "SS": 71,
+     "OAV": 21884,
+     "total_cost": 21010713,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 6815,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 38,
+       "ineligible_used": 1,
+       "cost": 2158108,
+       "budget_use": 78.8,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 9541,
+       "oversupply_pct": 0.0,
+       "backups": 8,
+       "primaries": 75,
+       "ineligible_used": 0,
+       "cost": 4716665,
+       "budget_use": 94.6,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 10904,
+       "oversupply_pct": 0.0,
+       "backups": 24,
+       "primaries": 52,
+       "ineligible_used": 0,
+       "cost": 7413153,
+       "budget_use": 109.1,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 7497,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 62,
+       "ineligible_used": 0,
+       "cost": 3172196,
+       "budget_use": 87.7,
+       "BC": 1
+      }
+     ],
+     "SS": 128,
+     "OAV": 26908,
+     "total_cost": 17460122,
+     "budget_ok_all": false
+    }
+   }
+  ]
+ },
+ {
+  "scale": 500,
+  "SC": 12199,
+  "EN": 10932,
+  "policy": {
+   "smax": 150,
+   "vmax": 69050
+  },
+  "cases": [
+   {
+    "scenario": "s0",
+    "name": "S0 Normal",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 111.9,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 24690809,
+       "budget_use": 179.5,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 51.4,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 32098372,
+       "budget_use": 128.2,
+       "BC": 0
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 32.5,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 38269850,
+       "budget_use": 112.2,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 92.7,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 29629077,
+       "budget_use": 163.2,
+       "BC": 0
+      }
+     ],
+     "SS": 0,
+     "OAV": 0,
+     "total_cost": 124688108,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 33848,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 181,
+       "ineligible_used": 17,
+       "cost": 10637714,
+       "budget_use": 77.3,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 47387,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 279,
+       "ineligible_used": 18,
+       "cost": 19886368,
+       "budget_use": 79.4,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 54157,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 331,
+       "ineligible_used": 18,
+       "cost": 27505568,
+       "budget_use": 80.6,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 37233,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 201,
+       "ineligible_used": 17,
+       "cost": 14131674,
+       "budget_use": 77.8,
+       "BC": 1
+      }
+     ],
+     "SS": 280,
+     "OAV": 37233,
+     "total_cost": 72161324,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s1",
+    "name": "S1 Partial",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 111.9,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 24690809,
+       "budget_use": 179.5,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 64806,
+       "oversupply_pct": 36.8,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 28982056,
+       "budget_use": 115.8,
+       "BC": 0
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 64806,
+       "oversupply_pct": 19.7,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 34554313,
+       "budget_use": 101.3,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 92.7,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 29629077,
+       "budget_use": 163.2,
+       "BC": 0
+      }
+     ],
+     "SS": 0,
+     "OAV": 13850,
+     "total_cost": 117856255,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 33848,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 181,
+       "ineligible_used": 17,
+       "cost": 10637714,
+       "budget_use": 77.3,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 47387,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 319,
+       "ineligible_used": 18,
+       "cost": 20099531,
+       "budget_use": 80.3,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 54157,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 383,
+       "ineligible_used": 18,
+       "cost": 27842962,
+       "budget_use": 81.6,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 37233,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 201,
+       "ineligible_used": 17,
+       "cost": 14131674,
+       "budget_use": 77.8,
+       "BC": 1
+      }
+     ],
+     "SS": 384,
+     "OAV": 50039,
+     "total_cost": 72711881,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s2",
+    "name": "S2 Region loss",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 111.9,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 24690809,
+       "budget_use": 179.5,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 47536,
+       "oversupply_pct": 0.3,
+       "backups": 19,
+       "primaries": 375,
+       "ineligible_used": 0,
+       "cost": 23446398,
+       "budget_use": 93.7,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 54358,
+       "oversupply_pct": 0.4,
+       "backups": 55,
+       "primaries": 375,
+       "ineligible_used": 0,
+       "cost": 33781147,
+       "budget_use": 99.0,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 43659,
+       "oversupply_pct": 17.3,
+       "backups": 0,
+       "primaries": 375,
+       "ineligible_used": 0,
+       "cost": 19044115,
+       "budget_use": 104.9,
+       "BC": 0
+      }
+     ],
+     "SS": 125,
+     "OAV": 49470,
+     "total_cost": 100962469,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 33848,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 181,
+       "ineligible_used": 17,
+       "cost": 10637714,
+       "budget_use": 77.3,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 47387,
+       "oversupply_pct": 0.0,
+       "backups": 19,
+       "primaries": 375,
+       "ineligible_used": 0,
+       "cost": 22895813,
+       "budget_use": 91.5,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 54157,
+       "oversupply_pct": 0.0,
+       "backups": 54,
+       "primaries": 375,
+       "ineligible_used": 0,
+       "cost": 32501993,
+       "budget_use": 95.3,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 37233,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 312,
+       "ineligible_used": 0,
+       "cost": 15795883,
+       "budget_use": 87.0,
+       "BC": 1
+      }
+     ],
+     "SS": 481,
+     "OAV": 87541,
+     "total_cost": 81831403,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s3",
+    "name": "S3 Multi-outage",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 111.9,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 24690809,
+       "budget_use": 179.5,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 51.4,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 32098372,
+       "budget_use": 128.2,
+       "BC": 0
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 54325,
+       "oversupply_pct": 0.3,
+       "backups": 16,
+       "primaries": 350,
+       "ineligible_used": 15,
+       "cost": 30055363,
+       "budget_use": 88.1,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 92.7,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 29629077,
+       "budget_use": 163.2,
+       "BC": 0
+      }
+     ],
+     "SS": 300,
+     "OAV": 48252,
+     "total_cost": 116473621,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 33848,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 181,
+       "ineligible_used": 17,
+       "cost": 10637714,
+       "budget_use": 77.3,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 47387,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 279,
+       "ineligible_used": 18,
+       "cost": 19886368,
+       "budget_use": 79.4,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 54157,
+       "oversupply_pct": 0.0,
+       "backups": 17,
+       "primaries": 350,
+       "ineligible_used": 15,
+       "cost": 29409921,
+       "budget_use": 86.2,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 37233,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 201,
+       "ineligible_used": 17,
+       "cost": 14131674,
+       "budget_use": 77.8,
+       "BC": 1
+      }
+     ],
+     "SS": 586,
+     "OAV": 83945,
+     "total_cost": 74065677,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s4",
+    "name": "S4 Compound",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 71731,
+       "oversupply_pct": 111.9,
+       "backups": 0,
+       "primaries": 500,
+       "ineligible_used": 18,
+       "cost": 24690809,
+       "budget_use": 179.5,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 47527,
+       "oversupply_pct": 0.3,
+       "backups": 46,
+       "primaries": 375,
+       "ineligible_used": 0,
+       "cost": 24665550,
+       "budget_use": 98.5,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 54184,
+       "oversupply_pct": 0.0,
+       "backups": 140,
+       "primaries": 256,
+       "ineligible_used": 0,
+       "cost": 38683973,
+       "budget_use": 113.4,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 43659,
+       "oversupply_pct": 17.3,
+       "backups": 0,
+       "primaries": 375,
+       "ineligible_used": 0,
+       "cost": 19044115,
+       "budget_use": 104.9,
+       "BC": 0
+      }
+     ],
+     "SS": 363,
+     "OAV": 117506,
+     "total_cost": 107084447,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 33848,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 181,
+       "ineligible_used": 17,
+       "cost": 10637714,
+       "budget_use": 77.3,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 47387,
+       "oversupply_pct": 0.0,
+       "backups": 45,
+       "primaries": 375,
+       "ineligible_used": 0,
+       "cost": 23757665,
+       "budget_use": 94.9,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 54157,
+       "oversupply_pct": 0.0,
+       "backups": 139,
+       "primaries": 256,
+       "ineligible_used": 0,
+       "cost": 37832723,
+       "budget_use": 110.9,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 37233,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 312,
+       "ineligible_used": 0,
+       "cost": 15795883,
+       "budget_use": 87.0,
+       "BC": 1
+      }
+     ],
+     "SS": 673,
+     "OAV": 142915,
+     "total_cost": 88023985,
+     "budget_ok_all": false
+    }
+   }
+  ]
+ },
+ {
+  "scale": 1000,
+  "SC": 24508,
+  "EN": 21461,
+  "policy": {
+   "smax": 300,
+   "vmax": 135795
+  },
+  "cases": [
+   {
+    "scenario": "s0",
+    "name": "S0 Normal",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 117.4,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 49935055,
+       "budget_use": 184.0,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 55.3,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 64914220,
+       "budget_use": 131.4,
+       "BC": 0
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 35.9,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 77399967,
+       "budget_use": 115.0,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 97.6,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 59921107,
+       "budget_use": 167.3,
+       "BC": 0
+      }
+     ],
+     "SS": 0,
+     "OAV": 0,
+     "total_cost": 252170349,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 66566,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 348,
+       "ineligible_used": 50,
+       "cost": 20951893,
+       "budget_use": 77.2,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 93193,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 533,
+       "ineligible_used": 53,
+       "cost": 39067499,
+       "budget_use": 79.1,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 106506,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 642,
+       "ineligible_used": 53,
+       "cost": 54009621,
+       "budget_use": 80.3,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 73223,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 390,
+       "ineligible_used": 51,
+       "cost": 27812352,
+       "budget_use": 77.7,
+       "BC": 1
+      }
+     ],
+     "SS": 546,
+     "OAV": 73223,
+     "total_cost": 141841365,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s1",
+    "name": "S1 Partial",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 117.4,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 49935055,
+       "budget_use": 184.0,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 130121,
+       "oversupply_pct": 39.6,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 58301386,
+       "budget_use": 118.1,
+       "BC": 0
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 130121,
+       "oversupply_pct": 22.2,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 69515907,
+       "budget_use": 103.3,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 97.6,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 59921107,
+       "budget_use": 167.3,
+       "BC": 0
+      }
+     ],
+     "SS": 0,
+     "OAV": 29200,
+     "total_cost": 237673455,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 66566,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 348,
+       "ineligible_used": 50,
+       "cost": 20951893,
+       "budget_use": 77.2,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 93193,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 612,
+       "ineligible_used": 53,
+       "cost": 39494144,
+       "budget_use": 80.0,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 106506,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 736,
+       "ineligible_used": 53,
+       "cost": 54688116,
+       "budget_use": 81.3,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 73223,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 390,
+       "ineligible_used": 51,
+       "cost": 27812352,
+       "budget_use": 77.7,
+       "BC": 1
+      }
+     ],
+     "SS": 734,
+     "OAV": 100587,
+     "total_cost": 142946505,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s2",
+    "name": "S2 Region loss",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 117.4,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 49935055,
+       "budget_use": 184.0,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 93386,
+       "oversupply_pct": 0.2,
+       "backups": 25,
+       "primaries": 750,
+       "ineligible_used": 0,
+       "cost": 45289279,
+       "budget_use": 91.7,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 106570,
+       "oversupply_pct": 0.1,
+       "backups": 92,
+       "primaries": 750,
+       "ineligible_used": 0,
+       "cost": 65095639,
+       "budget_use": 96.7,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 88479,
+       "oversupply_pct": 20.8,
+       "backups": 0,
+       "primaries": 750,
+       "ineligible_used": 0,
+       "cost": 38692951,
+       "budget_use": 108.0,
+       "BC": 0
+      }
+     ],
+     "SS": 250,
+     "OAV": 92424,
+     "total_cost": 199012924,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 66566,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 348,
+       "ineligible_used": 50,
+       "cost": 20951893,
+       "budget_use": 77.2,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 93193,
+       "oversupply_pct": 0.0,
+       "backups": 22,
+       "primaries": 750,
+       "ineligible_used": 0,
+       "cost": 44773720,
+       "budget_use": 90.7,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 106506,
+       "oversupply_pct": 0.0,
+       "backups": 86,
+       "primaries": 750,
+       "ineligible_used": 0,
+       "cost": 63429520,
+       "budget_use": 94.3,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 73223,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 599,
+       "ineligible_used": 0,
+       "cost": 30993694,
+       "budget_use": 86.5,
+       "BC": 1
+      }
+     ],
+     "SS": 995,
+     "OAV": 172327,
+     "total_cost": 160148827,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s3",
+    "name": "S3 Multi-outage",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 117.4,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 49935055,
+       "budget_use": 184.0,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 55.3,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 64914220,
+       "budget_use": 131.4,
+       "BC": 0
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 106646,
+       "oversupply_pct": 0.1,
+       "backups": 21,
+       "primaries": 700,
+       "ineligible_used": 44,
+       "cost": 58207058,
+       "budget_use": 86.5,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 97.6,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 59921107,
+       "budget_use": 167.3,
+       "BC": 0
+      }
+     ],
+     "SS": 600,
+     "OAV": 92510,
+     "total_cost": 232977440,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 66566,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 348,
+       "ineligible_used": 50,
+       "cost": 20951893,
+       "budget_use": 77.2,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 93193,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 533,
+       "ineligible_used": 53,
+       "cost": 39067499,
+       "budget_use": 79.1,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 106506,
+       "oversupply_pct": 0.0,
+       "backups": 19,
+       "primaries": 700,
+       "ineligible_used": 44,
+       "cost": 57727550,
+       "budget_use": 85.8,
+       "BC": 1
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 73223,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 390,
+       "ineligible_used": 51,
+       "cost": 27812352,
+       "budget_use": 77.7,
+       "BC": 1
+      }
+     ],
+     "SS": 1186,
+     "OAV": 168897,
+     "total_cost": 145559294,
+     "budget_ok_all": true
+    }
+   },
+   {
+    "scenario": "s4",
+    "name": "S4 Compound",
+    "omkar_asp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 144721,
+       "oversupply_pct": 117.4,
+       "backups": 0,
+       "primaries": 1000,
+       "ineligible_used": 53,
+       "cost": 49935055,
+       "budget_use": 184.0,
+       "BC": 0
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 93317,
+       "oversupply_pct": 0.1,
+       "backups": 74,
+       "primaries": 750,
+       "ineligible_used": 0,
+       "cost": 47407288,
+       "budget_use": 96.0,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 106671,
+       "oversupply_pct": 0.2,
+       "backups": 249,
+       "primaries": 521,
+       "ineligible_used": 0,
+       "cost": 74833524,
+       "budget_use": 111.2,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 88479,
+       "oversupply_pct": 20.8,
+       "backups": 0,
+       "primaries": 750,
+       "ineligible_used": 0,
+       "cost": 38692951,
+       "budget_use": 108.0,
+       "BC": 0
+      }
+     ],
+     "SS": 708,
+     "OAV": 222374,
+     "total_cost": 210868818,
+     "budget_ok_all": false
+    },
+    "omkar_milp": {
+     "feasible_all": true,
+     "per_period": [
+      {
+       "t": 1,
+       "feasible": true,
+       "supply": 66566,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 348,
+       "ineligible_used": 50,
+       "cost": 20951893,
+       "budget_use": 77.2,
+       "BC": 1
+      },
+      {
+       "t": 2,
+       "feasible": true,
+       "supply": 93193,
+       "oversupply_pct": 0.0,
+       "backups": 67,
+       "primaries": 750,
+       "ineligible_used": 0,
+       "cost": 46158791,
+       "budget_use": 93.5,
+       "BC": 1
+      },
+      {
+       "t": 3,
+       "feasible": true,
+       "supply": 106506,
+       "oversupply_pct": 0.0,
+       "backups": 245,
+       "primaries": 521,
+       "ineligible_used": 0,
+       "cost": 72772552,
+       "budget_use": 108.1,
+       "BC": 0
+      },
+      {
+       "t": 4,
+       "feasible": true,
+       "supply": 73223,
+       "oversupply_pct": 0.0,
+       "backups": 0,
+       "primaries": 599,
+       "ineligible_used": 0,
+       "cost": 30993694,
+       "budget_use": 86.5,
+       "BC": 1
+      }
+     ],
+     "SS": 1363,
+     "OAV": 275681,
+     "total_cost": 170876930,
+     "budget_ok_all": false
+    }
+   }
+  ]
+ }
+]
